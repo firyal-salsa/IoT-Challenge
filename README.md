@@ -1,2 +1,3 @@
-# IoT-Challenge
-I commit to learn and build environmental IoT project in 2026
+# DHT22
+Simulasi monitoring suhu dan temperatur ruangan menggunakan DHT22,
+![alt text](image.png)
